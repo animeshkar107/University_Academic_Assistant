@@ -1,0 +1,85 @@
+
+SAMPLE UNIVERSITY
+BACHELOR OF TECHNOLOGY - COMPUTER SCIENCE AND ENGINEERING
+SAMPLE COURSE SYLLABUS
+Fictional sample document for the GEN-03 RAG project.
+
+1. Programme Duration
+The B.Tech Computer Science and Engineering programme has a duration of four years.
+The programme consists of eight semesters.
+Each academic year normally consists of two semesters.
+
+The B.Tech CSE programme duration is four years.
+
+2. First Year Subjects
+Programming Fundamentals
+Engineering Mathematics
+Physics
+Basic Electrical Engineering
+Engineering Graphics
+Communication Skills
+
+Programming Fundamentals is the main programming-related subject in the first year.
+It introduces students to basic programming concepts, algorithms, problem-solving, and programming languages.
+Engineering Mathematics develops mathematical and analytical skills.
+
+3. Second Year Subjects
+Data Structures and Algorithms
+Object-Oriented Programming
+Database Management Systems
+Computer Organization
+Operating Systems
+Computer Networks
+
+The second year includes Data Structures and Algorithms, Object-Oriented Programming, Database Management Systems, Computer Organization, Operating Systems, and Computer Networks.
+
+Database Management Systems (DBMS) introduces students to database design, data storage, SQL, data retrieval, and database management.
+Data Structures and Algorithms and Object-Oriented Programming also support the development of database-driven software applications.
+
+The subjects related to database management include Database Management Systems, Data Structures and Algorithms, and Object-Oriented Programming.
+
+4. Third Year Subjects
+Software Engineering
+Artificial Intelligence
+Machine Learning
+Web Technologies
+Theory of Computation
+Design and Analysis of Algorithms
+
+The third year includes Software Engineering, Artificial Intelligence, Machine Learning, Web Technologies, Theory of Computation, and Design and Analysis of Algorithms.
+
+Artificial Intelligence is included in the third-year syllabus.
+Machine Learning introduces students to algorithms and techniques that enable computers to learn from data.
+Web Technologies covers the development of web-based applications.
+
+5. Fourth Year Subjects
+Cloud Computing
+Cyber Security
+Big Data Analytics
+Project Work
+Professional Electives
+Internship
+
+The fourth year includes Cloud Computing, Cyber Security, Big Data Analytics, Project Work, Professional Electives, and Internship.
+
+An internship is included in the fourth-year curriculum.
+Students gain practical exposure to professional environments through internship activities.
+Project Work allows students to apply their technical knowledge to practical problems.
+
+6. Practical Learning
+Laboratory sessions are included in programming, database, networking, and other technical courses.
+Students are expected to complete practical assignments and laboratory examinations.
+
+7. Project Work
+Students complete a final-year project to demonstrate their technical knowledge and problem-solving skills.
+The project may be individual or team-based, depending on departmental guidelines.
+
+8. Programme Objectives
+Develop programming and analytical skills.
+Understand computer systems and software development.
+Apply computing concepts to practical problems.
+Encourage research, innovation, and professional development.
+
+9. Additional Academic Information
+The programme combines theoretical subjects, practical laboratory work, projects, and professional learning.
+Students are encouraged to develop technical, analytical, communication, and teamwork skills.

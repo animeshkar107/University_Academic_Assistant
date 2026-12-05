@@ -1,0 +1,80 @@
+
+SAMPLE UNIVERSITY
+ADMISSION GUIDELINES
+Fictional sample document for the GEN-03 RAG project.
+
+1. Available Programme
+The university offers a four-year Bachelor of Technology programme in Computer Science and Engineering.
+
+2. Basic Eligibility
+Applicants should have completed higher secondary education or an equivalent qualification.
+Applicants should have studied Mathematics as a subject.
+Applicants must satisfy the applicable admission authority's eligibility requirements.
+
+Mathematics is a required subject for the sample B.Tech Computer Science and Engineering admission eligibility criteria.
+
+3. Application Process
+Applicants must complete the online application form.
+Applicants must provide their academic details.
+Applicants must upload the required documents.
+Applicants must submit the application before the announced deadline.
+
+4. Required Documents
+Class 10 mark sheet.
+Class 12 mark sheet.
+Identity proof.
+Recent passport-size photograph.
+Entrance examination scorecard, if applicable.
+
+The above documents are required for the admission application and document verification process.
+
+The documents required for admission verification include the Class 10 mark sheet, Class 12 mark sheet, identity proof, recent passport-size photograph, and entrance examination scorecard if applicable.
+
+5. Selection Process
+Admission is based on the applicable entrance examination, eligibility requirements, and seat availability.
+The final selection process is conducted according to the university's admission rules.
+
+Student selection is conducted based on entrance examination performance, fulfilment of eligibility requirements, and availability of seats.
+
+The admission application evaluation considers the applicant's entrance examination performance, fulfilment of eligibility requirements, and availability of seats.
+Applicants who satisfy the eligibility criteria are considered for admission according to the applicable selection rules.
+
+6. Fee Payment
+Selected applicants must pay the prescribed admission fee within the announced deadline.
+Fee details are published separately by the university.
+
+7. Admission Confirmation
+Admission is confirmed after document verification and successful completion of the required fee payment.
+
+8. Important Note
+The exact application dates, fee amounts, reservation rules, and entrance examination requirements are not specified in this sample document.
+Applicants should consult the official admission notification for those details.
+
+9. Sample Admission Deadline
+For demonstration purposes only, the fictional Sample University has an admission application deadline of 30 June 2027.
+Applicants must complete the online application form and upload all required documents before this date.
+Applications submitted after the deadline may not be considered.
+The exact sample admission deadline is 30 June 2027.
+This is a fictional sample deadline and is not an actual or official admission deadline.
+
+10. Sample University Address
+For demonstration purposes only:
+Sample University,
+University Road,
+Bhubaneswar, Odisha, India.
+
+The above is the fictional sample university address for this RAG project.
+It is not an actual university location.
+
+11. Sample Hostel Fees
+For demonstration purposes only, the fictional Sample University charges:
+Hostel accommodation fee: ₹60,000 per academic year.
+Hostel maintenance fee: ₹5,000 per academic year.
+Total sample hostel fee: ₹65,000 per academic year.
+
+The sample hostel fee is ₹65,000 per academic year, including accommodation and maintenance charges.
+These are fictional demonstration amounts and are not actual university fees.
+Actual hostel fees may vary according to accommodation type and university rules.
+
+12. Admission Enquiries
+Applicants should refer to the official admission notification for confirmed information about application dates, eligibility, entrance examinations, fees, and admission procedures.

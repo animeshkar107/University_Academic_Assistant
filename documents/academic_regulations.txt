@@ -1,0 +1,80 @@
+
+SAMPLE UNIVERSITY
+ACADEMIC REGULATIONS
+Fictional sample document for the GEN-03 RAG project.
+These are demonstration rules, not real university policies.
+
+1. Academic Year
+The academic year is divided into two semesters.
+Each semester normally lasts 16 weeks, excluding examination periods.
+There are two semesters in one academic year.
+
+2. Attendance
+Students are expected to maintain at least 75% attendance in each course.
+Attendance is calculated separately for every course.
+Students below the minimum attendance requirement may be restricted from appearing in the end-semester examination.
+Medical or other exceptional cases may be considered by the academic committee.
+
+The minimum attendance requirement for students is 75% in each course.
+Students with less than 75% attendance do not satisfy the minimum attendance requirement.
+Such students may be restricted from appearing in the end-semester examination.
+Exceptional medical or other cases may be considered by the academic committee.
+
+3. Assessment
+Each course is evaluated through internal assessment and an end-semester examination.
+Internal assessment carries 40% of the total marks.
+The end-semester examination carries 60% of the total marks.
+
+The internal assessment weightage is 40%.
+The end-semester examination weightage is 60%.
+
+4. Passing Criteria
+A student must obtain at least 40% overall marks in a course to pass.
+A student must also obtain at least 35% in the end-semester examination.
+Both passing requirements must be satisfied to pass a course.
+
+The minimum overall passing percentage is 40%.
+The minimum end-semester examination passing percentage is 35%.
+
+5. Grade System
+90-100: O
+80-89: A+
+70-79: A
+60-69: B+
+50-59: B
+40-49: C
+Below 40: F
+
+Students scoring between 90 and 100 marks are awarded the O grade.
+Students scoring between 80 and 89 marks are awarded the A+ grade.
+Students scoring between 70 and 79 marks are awarded the A grade.
+Students scoring between 60 and 69 marks are awarded the B+ grade.
+Students scoring between 50 and 59 marks are awarded the B grade.
+Students scoring between 40 and 49 marks are awarded the C grade.
+Students scoring below 40 marks are awarded the F grade.
+
+An F grade indicates that the student has failed the course and must follow the applicable re-examination rules.
+
+6. Re-examination
+Students who fail a course may register for the next available supplementary examination, subject to university rules.
+The supplementary examination provides students with another opportunity to clear a failed course.
+Registration and examination procedures are governed by university rules.
+
+7. Academic Integrity
+Plagiarism, impersonation, and examination malpractice are prohibited.
+Violations may result in disciplinary action.
+
+Students must submit original academic work and follow ethical practices during assignments, projects, examinations, and other academic activities.
+Academic integrity violations are handled according to university disciplinary rules.
+
+8. Leave
+Students should submit leave applications to the department.
+Approval of leave does not automatically guarantee attendance relaxation.
+
+Students should submit their leave application to the concerned department with the reason for absence.
+The department reviews the application according to applicable university rules.
+Students should obtain approval from the appropriate authority.
+
+9. Attendance and Leave Clarification
+Submitting a leave application does not automatically remove the attendance requirement.
+Students are still expected to maintain the minimum 75% attendance in each course unless an exceptional case is considered by the academic committee.
